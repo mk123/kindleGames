@@ -100,44 +100,34 @@ h1 {
   font-size: 28px;
 }
 
-/* Two columns, so that all the games fit on one screen */
-.menu-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}
-
+/* One game per row: the name fills the row, with the i button at the end.
+   Plain blocks rather than flex, so that any browser lays it out the same. */
 .menu-item {
-  display: flex;
-  width: 49%;
-  margin-bottom: 8px;
+  position: relative;
+  margin-bottom: 6px;
+  padding-right: 64px;
 }
 
 .menu .btn {
-  flex: 1;
-  padding: 10px;
-  font-size: 21px;
-  line-height: 26px;
-}
-
-/* The gap keeps a tap on i from starting the game by mistake */
-.menu .info-btn {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  margin-left: 6px;
-  font-family: Georgia, serif;
-  font-size: 26px;
-  font-style: italic;
-}
-
-.menu small {
   display: block;
-  font-size: 14px;
-  font-weight: normal;
-  line-height: 18px;
+  height: 46px;
+  padding: 9px 14px;
+  font-size: 21px;
+  line-height: 24px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.menu .info-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 54px;
+  padding: 9px 0;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-style: italic;
+  text-align: center;
 }
 
 /* Boards: js/common.js sets the pixel sizes */

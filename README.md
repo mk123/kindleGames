@@ -41,5 +41,8 @@ Then open http://localhost:8000.
 ## Add a game
 
 Copy a page in `games/`, add its script to `js/`, and link it from
-`index.html`. Describe how to play it in `info/`. `js/common.js` has the shared helpers. Keep the code to ES5, and
-avoid animation and timers.
+`index.html`. Describe how to play it in `info/`. `js/common.js` has the shared
+helpers. Keep the code to ES5, and avoid animation and timers.
+
+After changing `css/style.css`, raise the number in `style.css?v=2` on every
+page, so that the Kindle does not keep using its old copy.
