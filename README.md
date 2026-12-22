@@ -18,7 +18,7 @@ JavaScript, with no build step, made for slow black and white e-ink screens.
 - Word Guess
 - Math Target
 
-Tap Help in any game to see how to play it.
+Tap the i button next to a game on the menu to see how to play it.
 
 2048 and Sudoku save the game in progress, and 2048 and Memory Match save the
 best score. Clearing the browser's data erases these.
@@ -41,5 +41,5 @@ Then open http://localhost:8000.
 ## Add a game
 
 Copy a page in `games/`, add its script to `js/`, and link it from
-`index.html`. `js/common.js` has the shared helpers. Keep the code to ES5, and
+`index.html`. Describe how to play it in `info/`. `js/common.js` has the shared helpers. Keep the code to ES5, and
 avoid animation and timers.

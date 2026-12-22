@@ -75,19 +75,17 @@ h1 {
   padding-right: 2px;
 }
 
-/* Instructions, outside #page so that they do not shrink the board.
-   Full height, so that the Help link always brings them to the top. */
+/* How to play pages, opened with the i buttons on the menu */
 .help {
   box-sizing: border-box;
   max-width: 600px;
-  min-height: 100vh;
   margin: 0 auto;
-  padding: 16px;
+  padding: 8px;
   font-size: 18px;
   line-height: 25px;
 }
 
-.help h2 { margin: 0; font-size: 22px; }
+.help h2 { margin: 20px 0 0; font-size: 20px; }
 .help ul { padding-left: 22px; }
 .help li { margin-bottom: 8px; }
 
@@ -109,12 +107,30 @@ h1 {
   justify-content: space-between;
 }
 
-.menu .btn {
+.menu-item {
+  display: flex;
   width: 49%;
-  margin: 0 0 8px;
+  margin-bottom: 8px;
+}
+
+.menu .btn {
+  flex: 1;
   padding: 10px;
   font-size: 21px;
   line-height: 26px;
+}
+
+/* The gap keeps a tap on i from starting the game by mistake */
+.menu .info-btn {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  margin-left: 6px;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-style: italic;
 }
 
 .menu small {
