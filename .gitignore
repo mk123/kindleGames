@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+xcuserdata/
+
+# Build output and dependencies
+build/
+dist/
+.gradle/
+node_modules/
+
+# Logs
+*.log
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+local.properties
