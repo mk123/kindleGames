@@ -1,0 +1,179 @@
+/* Shared e-ink styles: black on white, no animation, no hover effects. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+  font-family: Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+#page {
+  padding: 8px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* Buttons and links that look like buttons */
+.btn {
+  display: inline-block;
+  box-sizing: border-box;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 2px solid #000;
+  border-radius: 6px;
+  background: #fff;
+  color: #000;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.btn.active {
+  background: #000;
+  color: #fff;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.status {
+  min-height: 24px;
+  margin: 8px 0;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 24px;
+}
+
+.controls {
+  display: flex;
+  margin: 8px 0 0;
+}
+
+.controls .btn {
+  flex: 1;
+  margin: 0 3px;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+/* Menu */
+.menu {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.menu h1 {
+  margin: 8px 0 12px;
+  font-size: 28px;
+}
+
+.menu .btn {
+  display: block;
+  margin: 0 0 8px;
+  padding: 10px;
+  font-size: 21px;
+  line-height: 26px;
+}
+
+.menu small {
+  display: block;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 18px;
+}
+
+/* Boards: js/common.js sets the pixel sizes */
+.board {
+  position: relative;
+  margin: 8px auto;
+  border: 2px solid #000;
+  overflow: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.cell {
+  display: flex;
+  float: left;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  line-height: 1;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.cell svg {
+  display: block;
+  width: 80%;
+  height: 80%;
+}
+
+.cell.win {
+  border-width: 5px;
+  background: #ccc;
+}
+
+/* 2048 */
+.swipe { touch-action: none; }
+.tile { border-width: 3px; }
+.tile.big { background: #000; color: #fff; border-color: #fff; }
+.tile.fresh { border-style: dashed; }
+.len3 { font-size: 80%; }
+.len4 { font-size: 65%; }
+.len5, .len6 { font-size: 50%; }
+
+/* Sudoku */
+.sudoku .cell { font-weight: normal; font-style: italic; }
+.sudoku .cell.given { font-weight: bold; font-style: normal; }
+.sudoku .cell.bad { background: #ccc; text-decoration: underline; }
+.sudoku .cell.selected { background: #000; color: #fff; }
+.sudoku .cell.edge-left { border-left-width: 4px; }
+.sudoku .cell.edge-top { border-top-width: 4px; }
+
+/* Minesweeper */
+.cell.covered { border: 3px outset #666; background: #ccc; }
+.cell.hit { background: #000; color: #fff; }
+
+/* Dots and Boxes */
+.line { position: absolute; box-sizing: border-box; background: #bbb; }
+.line.drawn { background: #000; }
+.line.recent { border: 2px solid #000; background: #fff; }
+.dot { position: absolute; border-radius: 50%; background: #000; }
+.box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* Memory Match */
+.card { border-width: 2px; }
+.card.down { border-width: 4px; background: #ccc; }
+.card.open { border-width: 5px; }
