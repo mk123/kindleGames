@@ -11,6 +11,7 @@
     <div class="bar">
       <a class="btn" href="../index.html">Menu</a>
       <h1>2048</h1>
+      <a class="btn" href="#help">Help</a>
       <button class="btn" id="new" type="button">New game</button>
     </div>
     <div class="status" id="status"></div>
@@ -21,6 +22,18 @@
       <button class="btn" id="down" type="button">Down</button>
       <button class="btn" id="right" type="button">Right</button>
     </div>
+  </div>
+  <div class="help" id="help">
+    <h2>How to play</h2>
+    <p><b>Goal:</b> Merge tiles to make one that reads 2048.</p>
+    <ul>
+      <li>Tap Left, Up, Down or Right, or swipe on the board. All tiles slide that way as far as they can.</li>
+      <li>Two tiles with the same number merge into one with their sum, which is added to your score.</li>
+      <li>After each move a new 2 or 4 appears. It has a dashed border.</li>
+      <li>You can keep playing after 2048. The game ends when no move is possible.</li>
+    </ul>
+    <p><b>Tip:</b> Keep your largest tile in one corner and build next to it.</p>
+    <a class="btn" href="#page">Back to game</a>
   </div>
   <script src="../js/common.js"></script>
   <script src="../js/2048.js"></script>

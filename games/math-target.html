@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Math Target</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div id="page">
+    <div class="bar">
+      <a class="btn" href="../index.html">Menu</a>
+      <h1>Math Target</h1>
+      <a class="btn" href="#help">Help</a>
+      <button class="btn" id="new" type="button">New game</button>
+    </div>
+    <div class="status" id="status"></div>
+    <div class="target" id="target"></div>
+    <div class="board" id="board"></div>
+    <div class="controls">
+      <button class="btn sign" id="add" type="button">+</button>
+      <button class="btn sign" id="subtract" type="button">&minus;</button>
+      <button class="btn sign" id="multiply" type="button">&times;</button>
+      <button class="btn sign" id="divide" type="button">&divide;</button>
+    </div>
+    <div class="steps">
+      <div class="step" id="step0"></div>
+      <div class="step" id="step1"></div>
+      <div class="step" id="step2"></div>
+    </div>
+    <div class="controls">
+      <button class="btn" id="undo" type="button">Undo</button>
+      <button class="btn" id="restart" type="button">Start over</button>
+      <button class="btn" id="answer" type="button">Show answer</button>
+    </div>
+    <div class="controls">
+      <button class="btn" id="easy" type="button">Easy</button>
+      <button class="btn" id="medium" type="button">Medium</button>
+      <button class="btn" id="hard" type="button">Hard</button>
+    </div>
+  </div>
+  <div class="help" id="help">
+    <h2>How to play</h2>
+    <p><b>Goal:</b> Combine all four numbers to make the target.</p>
+    <ul>
+      <li>Tap a number, then a sign, then another number. The two numbers are replaced by the result.</li>
+      <li>Go on until one number is left. It must be the target.</li>
+      <li>Results cannot go below zero, and a division must come out even.</li>
+      <li>Every puzzle has an answer. Easy needs only plus and minus, Medium adds times, and Hard adds division.</li>
+    </ul>
+    <p><b>Tip:</b> Work backwards: ask which two numbers could make the target in the last step.</p>
+    <a class="btn" href="#page">Back to game</a>
+  </div>
+  <script src="../js/common.js"></script>
+  <script src="../js/math-target.js"></script>
+</body>
+</html>

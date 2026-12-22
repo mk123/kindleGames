@@ -14,6 +14,11 @@ JavaScript, with no build step, made for slow black and white e-ink screens.
 - Connect Four
 - Dots and Boxes
 - Memory Match
+- Battleship
+- Word Guess
+- Math Target
+
+Tap Help in any game to see how to play it.
 
 2048 and Sudoku save the game in progress, and 2048 and Memory Match save the
 best score. Clearing the browser's data erases these.

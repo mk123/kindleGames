@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Guess</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div id="page">
+    <div class="bar">
+      <a class="btn" href="../index.html">Menu</a>
+      <h1>Word Guess</h1>
+      <a class="btn" href="#help">Help</a>
+      <button class="btn" id="new" type="button">New game</button>
+    </div>
+    <div class="status" id="status"></div>
+    <div class="board" id="board"></div>
+    <div class="controls keys">
+      <button class="btn" id="keyQ" type="button">Q</button>
+      <button class="btn" id="keyW" type="button">W</button>
+      <button class="btn" id="keyE" type="button">E</button>
+      <button class="btn" id="keyR" type="button">R</button>
+      <button class="btn" id="keyT" type="button">T</button>
+      <button class="btn" id="keyY" type="button">Y</button>
+      <button class="btn" id="keyU" type="button">U</button>
+      <button class="btn" id="keyI" type="button">I</button>
+      <button class="btn" id="keyO" type="button">O</button>
+      <button class="btn" id="keyP" type="button">P</button>
+    </div>
+    <div class="controls keys">
+      <button class="btn" id="keyA" type="button">A</button>
+      <button class="btn" id="keyS" type="button">S</button>
+      <button class="btn" id="keyD" type="button">D</button>
+      <button class="btn" id="keyF" type="button">F</button>
+      <button class="btn" id="keyG" type="button">G</button>
+      <button class="btn" id="keyH" type="button">H</button>
+      <button class="btn" id="keyJ" type="button">J</button>
+      <button class="btn" id="keyK" type="button">K</button>
+      <button class="btn" id="keyL" type="button">L</button>
+    </div>
+    <div class="controls keys">
+      <button class="btn wide" id="enter" type="button">Enter</button>
+      <button class="btn" id="keyZ" type="button">Z</button>
+      <button class="btn" id="keyX" type="button">X</button>
+      <button class="btn" id="keyC" type="button">C</button>
+      <button class="btn" id="keyV" type="button">V</button>
+      <button class="btn" id="keyB" type="button">B</button>
+      <button class="btn" id="keyN" type="button">N</button>
+      <button class="btn" id="keyM" type="button">M</button>
+      <button class="btn wide" id="erase" type="button">Del</button>
+    </div>
+    <div class="controls">
+      <button class="btn" id="four" type="button">4 letters</button>
+      <button class="btn" id="five" type="button">5 letters</button>
+    </div>
+  </div>
+  <div class="help" id="help">
+    <h2>How to play</h2>
+    <p><b>Goal:</b> Find the hidden word in six guesses.</p>
+    <ul>
+      <li>Type a word and tap Enter. Del removes the last letter.</li>
+      <li>A black cell means the letter is in the right place.</li>
+      <li>A grey cell with a dashed border means the letter is in the word, but in another place.</li>
+      <li>A crossed-out letter is not in the word, or not there again.</li>
+      <li>The game does not check your spelling, so any letters count as a guess.</li>
+    </ul>
+    <p><b>Tip:</b> Start with a word that has common letters, such as E, A, R, S and T.</p>
+    <a class="btn" href="#page">Back to game</a>
+  </div>
+  <script src="../js/common.js"></script>
+  <script src="../js/word-guess.js"></script>
+</body>
+</html>

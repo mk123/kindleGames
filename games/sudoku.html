@@ -11,6 +11,7 @@
     <div class="bar">
       <a class="btn" href="../index.html">Menu</a>
       <h1>Sudoku</h1>
+      <a class="btn" href="#help">Help</a>
       <button class="btn" id="new" type="button">New game</button>
     </div>
     <div class="status" id="status"></div>
@@ -34,6 +35,18 @@
       <button class="btn" id="medium" type="button">Medium</button>
       <button class="btn" id="hard" type="button">Hard</button>
     </div>
+  </div>
+  <div class="help" id="help">
+    <h2>How to play</h2>
+    <p><b>Goal:</b> Fill the grid so that every row, every column and every 3x3 box holds the numbers 1 to 9 once each.</p>
+    <ul>
+      <li>Tap a cell to select it, then tap a number below the grid. Erase clears the cell.</li>
+      <li>Bold numbers are part of the puzzle and cannot be changed.</li>
+      <li>Numbers that clash are underlined on grey.</li>
+      <li>Easy, Medium and Hard start a new puzzle at that level. Your puzzle is saved if you leave.</li>
+    </ul>
+    <p><b>Tip:</b> Start with the rows, columns and boxes that are almost full.</p>
+    <a class="btn" href="#page">Back to game</a>
   </div>
   <script src="../js/common.js"></script>
   <script src="../js/sudoku.js"></script>
